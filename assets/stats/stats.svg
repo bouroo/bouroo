@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kawin Viriyaprasopsook's GitHub Stats, Rank: A++</title>
-        <desc id="descId">Total Stars Earned: 12, Total Commits  : 12, Total PRs: 407, Total Issues: 8, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 12, Total Commits  : 12, Total PRs: 409, Total Issues: 10, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -67,7 +67,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 112.40593716373898;
+        stroke-dashoffset: 112.37022749270153;
       }
     }
   
@@ -186,7 +186,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >407</text>
+      >409</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -201,7 +201,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >8</text>
+      >10</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -216,7 +216,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >6</text>
+      >8</text>
     </g>
   </g>
     </svg>
